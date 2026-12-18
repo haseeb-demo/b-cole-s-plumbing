@@ -1,0 +1,269 @@
+{
+  "longitude": -89.931339,
+  "input_id": "6efb621c-7352-4a72-83e7-26d0f62f023e",
+  "link": "https://www.google.com/maps/place/B+Cole%E2%80%99s+Plumbing/data=!4m7!3m6!1s0x6f7673ff64984f5d:0xd9f527a78a1c14e8!8m2!3d29.958383!4d-89.931339!16s%2Fg%2F11xs0gmzl6!19sChIJXU-YZP9zdm8R6BQciqcn9dk?authuser=0&hl=en&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
+  "cid": "15705502876054590696",
+  "title": "B Cole’s Plumbing",
+  "categories": [
+    "Plumber",
+    "Service establishment"
+  ],
+  "category": "Plumber",
+  "address": "",
+  "open_hours": {},
+  "popular_times": {},
+  "web_site": "",
+  "phone": "(504) 405-1026",
+  "plus_code": "",
+  "review_count": 50,
+  "review_rating": 5,
+  "reviews_per_rating": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 1,
+    "5": 49
+  },
+  "latitude": 29.958382999999998,
+  "longtitude": -89.931339,
+  "status": "",
+  "description": "",
+  "reviews_link": "",
+  "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLe1Ir_69eFyDa97_lPEU0hImueTFLoQRH5bmHxed29JqGHNcX3d6AS3KplPzlVTIaiLSBWnwr7Oi5byS6FkdFY982-0xWj-jC2DyDztvKtNkh4Ps10OzreaCv7HaceAYSNUgDlqFi2nx7YG=w408-h544-k-no",
+  "timezone": "America/Chicago",
+  "price_range": "",
+  "data_id": "0x6f7673ff64984f5d:0xd9f527a78a1c14e8",
+  "street_view_url": "",
+  "place_id": "ChIJXU-YZP9zdm8R6BQciqcn9dk",
+  "images": [
+    {
+      "title": "All",
+      "image": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TPy9LSops_bJ456lTUguzbB_StqSaJ8LP7IQ0O8id0hQH7UyX_gwzD9kAnG84YH0VjjZi1W42-k3rKDxS9aV77KH7TxS8WzPLJz7UCIw1_si_UPUFivfR693l7Kx8McHjUEMB8uWziXCVC=w224-h298-k-no"
+    },
+    {
+      "title": "Inside",
+      "image": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QmRnMWEYULzKi0oR6prfbrZiqB0eoK-71nhUviYy0SxUN74xZ8mY0OPBLToSbiQFSeNOWWnhJE_Vu4Yle6FdnvMZhtKQck3s1lWQ5XC602UdHIR51kvFqkjeAuG4lvOzBZDZxXCKXpRzI=w224-h298-k-no"
+    },
+    {
+      "title": "Bathroom",
+      "image": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Rv3P-Hr7_N4CapJ9vEyZqh7PoXuYtYRVQ-zoAVxPKlnXEvNz03XmYBcTXXkOTKTdDYYgHW0zzMkxhkMKuN5anLJkihNNRjEfgaSA8noTHSYvORvInc1G7vCyblQbMFY3KfqrT83Yq1hxcg=w224-h298-k-no"
+    },
+    {
+      "title": "Pipe",
+      "image": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SzsOF7FurpU4gQ2nHgjbFQ5-5uVSA2DZUn7ZkBEVvtopN8Qbe_bnvvjgrXAfLIQGYQFVMk55FasCuL-d86-dHpZMlfWFcWu4vMu_oRfwsWeHCkBGBy3Zg6Qz2DEtSmKlqRro-B-w2rwic=w224-h298-k-no"
+    },
+    {
+      "title": "By owner",
+      "image": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9R7fGjXWaudXNsaIubZOyeRmWnGS4riM8Cnzroev-clvHwYB9-U_5jGd4DLnmYhvL7r4OxK3EVmsfzM2LtrkUdxeAKHlp0KuGm36WURYmHEgc1XrNgPkKjSYTMY21VBZi9_euzDEfzZ7Rr4=w224-h298-k-no"
+    }
+  ],
+  "reservations": null,
+  "order_online": null,
+  "menu": {
+    "link": "",
+    "source": ""
+  },
+  "owner": {
+    "id": "112330591737590800256",
+    "name": "B Cole’s Plumbing (Owner)",
+    "link": "https://www.google.com/maps/contrib/112330591737590800256"
+  },
+  "complete_address": {
+    "borough": "",
+    "street": "",
+    "city": "",
+    "postal_code": "",
+    "state": "",
+    "country": ""
+  },
+  "credit_cards_accepted": null,
+  "about": [
+    {
+      "id": "offerings",
+      "name": "Offerings",
+      "options": [
+        {
+          "name": "Repair services",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "payments",
+      "name": "Payments",
+      "options": [
+        {
+          "name": "Credit cards",
+          "enabled": true
+        }
+      ]
+    }
+  ],
+  "user_reviews": [
+    {
+      "Name": "Kimberly Brown",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a/ACg8ocKs0G1VgxRgq-cw3GrgYenbVSom2Rltt8nqCq3cGasVqeih6A=s120-c-rp-mo-br100",
+      "Rating": 5,
+      "Description": "Brandon did exceptional work installing our water heater. He was very professional and precise from start to finish. We are very pleased with his work and will definitely will call on him again for anything we may need in the future. I recommend if anyone is having trouble with their water heater or anything dealing with plumbing call him, we did and the next day he came out checked our old unit and installed the new one. Great job!",
+      "Images": [
+        "https://lh3.googleusercontent.com/grass-cs/AABkmLcqhMouZmB1FM7YikX1vDu-3lOIhkV7MLK2Sd7vqyV0C0sFLTGdB9RD84tz3U0c5NDmV05TwZtNWz8L5S_zyN0z1WWXS_rb5x2dh_cQxH4OWn7LxEhRRdGiDmYRc9cevzlaN41O2HsM0yYe=k-no",
+        "https://lh3.googleusercontent.com/grass-cs/AABkmLe8L90a8He0McJk38fqp5jxeHm93IkS1mrMgl373Y4bpYHXKBWqJh2YPmQ6xLMAcvIHUs88sjYGR99oqukEezcekq8W0TkHm_gKL0pWPEMeYGc05S1tbeX-4f3P2914Et1MaaERiSmeVCQM=k-no"
+      ],
+      "When": "9 months ago",
+      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pKdU9UaG5XbE5SYzNWQldXdFdiMkYzVVhFM1VVRRAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/113816891439147933128/reviews?hl=en-US",
+      "posted_at_unix_micros": 1770478737280654,
+      "updated_at_unix_micros": 1770478737280654,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "Brandon did exceptional work installing our water heater. He was very professional and precise from start to finish. We are very pleased with his work and will definitely will call on him again for anything we may need in the future. I recommend if anyone is having trouble with their water heater or anything dealing with plumbing call him, we did and the next day he came out checked our old unit and installed the new one. Great job!",
+      "text_translated": "",
+      "published_at": "2026-02-07T15:38:57.280654Z"
+    },
+    {
+      "Name": "Johnny Tran",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a-/ALV-UjUbIWk_kN6B87fxuAeRWZnOYB7zuucQIqqYLxnyu7fSWIpS9NFLug=s120-c-rp-mo-br100",
+      "Rating": 5,
+      "Description": "Easy and friendly to talk with. Made an appointment and came on time. Kitchen sink was clogged they helped get the clogged pipes cleaned out it was behind my wall. I couldn't get to it myself to do the job, it needed a plumber and they took care of it for me they did a good job with no issues and price was reasonable. Will recommend B Cole’s Plumbing to anyone. Thank you.",
+      "Images": null,
+      "When": "a month ago",
+      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xOWFV6Y3pibVZ3ZVZwWU5FaE5iamx4VEhBM1ZVRRAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/104269659584180951000/reviews?hl=en-US",
+      "posted_at_unix_micros": 1792246535539746,
+      "updated_at_unix_micros": 1792246535539746,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "Easy and friendly to talk with. Made an appointment and came on time. Kitchen sink was clogged they helped get the clogged pipes cleaned out it was behind my wall. I couldn't get to it myself to do the job, it needed a plumber and they took care of it for me they did a good job with no issues and price was reasonable. Will recommend B Cole’s Plumbing to anyone. Thank you.",
+      "text_translated": "",
+      "published_at": "2026-10-17T14:15:35.539746Z"
+    },
+    {
+      "Name": "Chris Shirer",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a/ACg8ocKLDw0GlNYd-AgrnKWVuhP5f5kdkmydTDx97g8k1v0f0nE-3w=s120-c-rp-mo-br100",
+      "Rating": 5,
+      "Description": "Brandon came and saved the day! Our water heater was leaking and overheating, and we needed help fast. We called several places and got AI answering services that weren’t helpful at all and quoting several hundred dollars over what we eventually paid. Once we got things turned off and conditions made safe overnight, Brandon answered our call first thing in the morning and came thru within hours with a brand new water heater, installed faster than I ever thought possible, and disposed of the old leaky one. Solid service, solid dude. I pray we never need a plumber again, but if we do, Brandon’s our guy. Customer for life!",
+      "Images": null,
+      "When": "a month ago",
+      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2t0WVJraHJUbXBKV2t0aFVqZFVWRGwwVUZZMVMwRRAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/113161773523532081828/reviews?hl=en-US",
+      "posted_at_unix_micros": 1792102058278185,
+      "updated_at_unix_micros": 1792102058278185,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "Brandon came and saved the day! Our water heater was leaking and overheating, and we needed help fast. We called several places and got AI answering services that weren’t helpful at all and quoting several hundred dollars over what we eventually paid. Once we got things turned off and conditions made safe overnight, Brandon answered our call first thing in the morning and came thru within hours with a brand new water heater, installed faster than I ever thought possible, and disposed of the old leaky one. Solid service, solid dude. I pray we never need a plumber again, but if we do, Brandon’s our guy. Customer for life!",
+      "text_translated": "",
+      "published_at": "2026-10-15T22:07:38.278185Z"
+    },
+    {
+      "Name": "Brad Shields",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a/ACg8ocK5-61KBUpC05lU8Eg9isxlMcCFHLUurYNbDTnh-b8ZTu2pKw=s120-c-rp-mo-br100",
+      "Rating": 5,
+      "Description": "Showed up on time and professional\nHe serviced my tankless water heater when everyone else just said replace it! Working Great! Thanks a lot Brandon\nBrad Shields",
+      "Images": null,
+      "When": "2 months ago",
+      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25aSWVXMXNZWE50VW5sa1gwZG9WMlI2VmxCMldHYxAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/108658668244163093220/reviews?hl=en-US",
+      "posted_at_unix_micros": 1791218548335690,
+      "updated_at_unix_micros": 1791218548335690,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "Showed up on time and professional\nHe serviced my tankless water heater when everyone else just said replace it! Working Great! Thanks a lot Brandon\nBrad Shields",
+      "text_translated": "",
+      "published_at": "2026-10-05T16:42:28.33569Z"
+    },
+    {
+      "Name": "Morgan G",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a-/ALV-UjU2N9Kbb4nTCy-ooFvGPowkcYO1DbB1KUXqj762lqmDfkv8A_zx=s120-c-rp-mo-ba12-br100",
+      "Rating": 5,
+      "Description": "Brandon was very informative, worked fast & fixed our issue in less time than I thought it would take. Great plumber & affordable. I would definitely recommend!",
+      "Images": null,
+      "When": "4 months ago",
+      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xNd2QwRmxTbVZHZUc5cVVETXdhSGREZDBkMlQwRRAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/100821852804581350113/reviews?hl=en-US",
+      "posted_at_unix_micros": 1785164348048961,
+      "updated_at_unix_micros": 1785164348048961,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "Brandon was very informative, worked fast & fixed our issue in less time than I thought it would take. Great plumber & affordable. I would definitely recommend!",
+      "text_translated": "",
+      "published_at": "2026-07-27T14:59:08.048961Z"
+    },
+    {
+      "Name": "Mary Ellen Kothmann",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a/ACg8ocLS076ABaZMtAW3sG8aDp1v9OEymXms5yapdn_RYWOtg8Py6w=s120-c-rp-mo-br100",
+      "Rating": 5,
+      "Description": "Excellent service.    I would definitely recommend Brandon to my friends and family.   His work is exceptional.",
+      "Images": null,
+      "When": "3 months ago",
+      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2t0Qk1FWkJVelJMVlRKWFVrUkNTVFl4Y0c5dU5WRRAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/101190673565162423373/reviews?hl=en-US",
+      "posted_at_unix_micros": 1788442206755058,
+      "updated_at_unix_micros": 1788442206755058,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "Excellent service.    I would definitely recommend Brandon to my friends and family.   His work is exceptional.",
+      "text_translated": "",
+      "published_at": "2026-09-03T13:30:06.755058Z"
+    },
+    {
+      "Name": "Glenn Gapultos",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a-/ALV-UjWIQrn2otV8b2PJZuUf7--faAr9nHEdpbxnG5_J_uxHDEZh_vo=s120-c-rp-mo-ba12-br100",
+      "Rating": 5,
+      "Description": "Brandon came highly recommended and definitely lived up to the hype. He was very communicative and responsive over text (which is pretty rare these days). He and his brother fixed a gas leak, repaired an issue in my primary bathroom, and cleaned my tankless water heater—all in about an hour and at a very fair price. They were super friendly, diagnosed the problems quickly, and got everything taken care of efficiently. I’ll definitely be recommending him to others.",
+      "Images": null,
+      "When": "8 months ago",
+      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pKUGRuWldUbHBFTkdkR2MzWlRTRzloUkdaVk1sRRAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/101251819206323335544/reviews?hl=en-US",
+      "posted_at_unix_micros": 1773156361808123,
+      "updated_at_unix_micros": 1773156361808123,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "Brandon came highly recommended and definitely lived up to the hype. He was very communicative and responsive over text (which is pretty rare these days). He and his brother fixed a gas leak, repaired an issue in my primary bathroom, and cleaned my tankless water heater—all in about an hour and at a very fair price. They were super friendly, diagnosed the problems quickly, and got everything taken care of efficiently. I’ll definitely be recommending him to others.",
+      "text_translated": "",
+      "published_at": "2026-03-10T15:26:01.808123Z"
+    },
+    {
+      "Name": "Jordy Spitale",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a/ACg8ocKSBLHkYwkzBxy0NIKQDU9QdQNXjaFb3XJKdG31Ni1C-KU_-Q=s120-c-rp-mo-br100",
+      "Rating": 5,
+      "Description": "Incredible timing. Fair pricing and high quality work. Biggest thing… he shows up on time and is friendly to my customers",
+      "Images": null,
+      "When": "3 months ago",
+      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21GUFJWOVdjR2h4ZUVwS1ZGaEZUVFZ3U0hBeFMyYxAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/100900805292559870223/reviews?hl=en-US",
+      "posted_at_unix_micros": 1788440412368044,
+      "updated_at_unix_micros": 1788440412368044,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "Incredible timing. Fair pricing and high quality work. Biggest thing… he shows up on time and is friendly to my customers",
+      "text_translated": "",
+      "published_at": "2026-09-03T13:00:12.368044Z"
+    }
+  ],
+  "user_reviews_extended": null,
+  "emails": null
+}
